@@ -1,0 +1,23 @@
+citHeader("To cite the WeGrowHealthR package in publications, please use:")
+
+bibentry(
+  bibtype = "Manual",
+  title = "WeGrowHealthR: Child Growth Data Analysis, Modelling and Reproducible Workflows",
+  author = person("Nhan Thi", "Ho", comment = c(ORCID = "0000-0002-7898-0956")),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  textVersion = paste0("Ho NT (2026). WeGrowHealthR: Child Growth Data Analysis, Modelling and Reproducible Workflows. R package version ", meta$Version, ".")
+)
+
+## When the software paper is published, uncomment and complete this entry,
+## and put it above the Manual entry so it is listed first.
+# bibentry(
+#   bibtype = "Article",
+#   title = "WeGrowHealthR: ...",
+#   author = person("Nhan Thi", "Ho"),
+#   journal = "...", year = "...", volume = "...", pages = "...",
+#   doi = "...",
+#   textVersion = "Ho NT. WeGrowHealthR: ... Journal. Year;Vol:Pages."
+# )
+
+citFooter("To cite the studies whose analyses a flow reproduces, use wgh_references().")
